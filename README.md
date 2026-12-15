@@ -26,7 +26,7 @@ Programa en Python que solicita una contraseña mediante `input()` y repite la p
 
 ## Video demostrativo
 
-- **Enlace al video (2 a 3 minutos):** [Pega aquí el enlace de tu video]
+- **Enlace al video (2 a 3 minutos):** (https://youtu.be/SBG6Mo5MGUk)
 
 ## Declaración de uso de IA
 
