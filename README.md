@@ -1,4 +1,4 @@
-# Proyecto Módulo 3
+# Proyecto Módulo 3 - Validación de Contraseña
 
 ## Integrante
 
